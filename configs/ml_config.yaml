@@ -1,0 +1,17 @@
+# Machine-learning modeling configuration.
+
+target_col: group
+case: Case
+control: Control
+test_size: 0.2
+random_state: 42
+cv_folds: 5
+
+models:
+  - logistic_elastic_net
+  - random_forest
+  - svm_rbf
+
+feature_selection:
+  top_k: 50
+  correlation_threshold: 0.90

@@ -1,0 +1,30 @@
+# Metabolite annotation configuration.
+
+ion_mode: positive
+mz_tolerance_ppm: 10
+rt_tolerance_seconds: 30
+
+adducts_positive:
+  - name: M+H
+    mass_shift: 1.007276
+    charge: 1
+  - name: M+Na
+    mass_shift: 22.989218
+    charge: 1
+  - name: M+K
+    mass_shift: 38.963158
+    charge: 1
+  - name: M+NH4
+    mass_shift: 18.033823
+    charge: 1
+
+adducts_negative:
+  - name: M-H
+    mass_shift: -1.007276
+    charge: -1
+  - name: M+Cl
+    mass_shift: 34.969402
+    charge: -1
+  - name: M+FA-H
+    mass_shift: 44.998201
+    charge: -1

@@ -1,0 +1,6 @@
+pathway,metabolite_id,metabolite_name
+Glycolysis,C00031,Glucose
+Glycolysis,C00022,Pyruvate
+Glycolysis,C00186,Lactate
+TCA cycle,C00036,Oxaloacetate
+TCA cycle,C00042,Succinate

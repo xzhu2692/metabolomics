@@ -1,0 +1,6 @@
+sample_id,file_name,group,batch,injection_order,is_qc,subject_id,time
+S001,S001.mzML,Control,Batch1,1,false,P001,0
+S002,S002.mzML,Control,Batch1,2,false,P002,0
+S003,S003.mzML,Case,Batch1,3,false,P003,0
+S004,S004.mzML,Case,Batch1,4,false,P004,0
+QC01,QC01.mzML,QC,Batch1,5,true,QC,0

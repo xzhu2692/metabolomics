@@ -1,0 +1,28 @@
+# Metabolomics preprocessing configuration.
+
+feature_table:
+  feature_id_col: feature_id
+  mz_col: mz
+  rt_col: rt
+
+filtering:
+  max_missing_fraction_all: 0.50
+  max_missing_fraction_per_group: 0.50
+  min_qc_presence_fraction: 0.70
+  qc_rsd_threshold: 30.0
+
+imputation:
+  method: half_min
+  knn_neighbors: 5
+
+normalization:
+  method: total_area
+  log_transform: true
+  log_base: 2
+  scaling: pareto
+
+batch_correction:
+  method: none
+  batch_col: batch
+  qc_col: is_qc
+  injection_order_col: injection_order

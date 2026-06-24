@@ -1,0 +1,4 @@
+metabolite_id,metabolite_name,exact_mass,rt,formula,pathway,kegg_id,hmdb_id
+C00031,Glucose,180.0634,320.0,C6H12O6,Glycolysis,C00031,HMDB0000122
+C00022,Pyruvate,88.0160,180.0,C3H4O3,Glycolysis,C00022,HMDB0000243
+C00186,Lactate,90.0317,210.0,C3H6O3,Glycolysis,C00186,HMDB0000190
