@@ -1,4 +1,4 @@
-# Full R and Python Code Templates for Metabolomics Analysis
+# Metabolomics Analysis
 
 This repository provides a complete research template for metabolomics analysis, including LC-MS, GC-MS, targeted metabolomics, and untargeted metabolomics workflows.
 
